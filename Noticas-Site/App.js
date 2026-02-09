@@ -14,7 +14,7 @@ export default function App() {
           <Ionicons name="menu" size={28} color="#fff" />
         </TouchableOpacity>
 
-        <Text style={styles.title}>Pou News</Text>
+        <Text style={styles.title}>Atlas News</Text>
 
         <TouchableOpacity onPress={() => setPerfilAberto(true)}>
           <Ionicons name="person-circle-outline" size={45} color="#fff" />
@@ -32,13 +32,23 @@ export default function App() {
 
       <ScrollView style={styles.content}>
         <NewsItem
-          title="Manchester vence Newcastle por 3x1 em partida emocionante"
+          image='https://rollingstone.com.br/wp-content/uploads/2025/11/Labubu-miniatura-de-pelucia-que-virou-febre-global-vai-ganhar-filme-.jpg'
+          title="Labubu Conquista as Telonas: Miniatura de Pelúcia Ganha Filme Próprio"
         />
         <NewsItem 
-          title="Ataque em mesquita no Paquistão deixa dezenas de mortos e feridos" 
+          title="Ataque em mesquita no Paquistão deixa dezenas de mortos e feridos"
         />
         <NewsItem 
           title="Mercado de tecnologia em queda devido a receios com IA" 
+        />
+        <NewsItem 
+          title="Manchester City vence o Liverpool por 2 a 1 em grande duelo" 
+        />
+        <NewsItem 
+          title="Nova ferramenta de inteligência artificial promete aumentar a produtividade no trabalho"
+        />
+        <NewsItem 
+          title="Líderes mundiais se reúnem para discutir mudanças climáticas e segurança global"
         />
       </ScrollView>
 
@@ -46,23 +56,16 @@ export default function App() {
         <View style={styles.modalFundo}>
           <View style={[styles.perfilConteudo]}>
             <Pressable style={styles.fechar} onPress={() => setPerfilAberto(false)}>
-              <EvilIcons name="close" size={24} color="black"/>
+              <EvilIcons name="close" size={24} color="#fff"/>
             </Pressable>
 
             <Text style={[styles.loginTitulo]}>Login</Text>
 
             <Text style={[styles.label]}>Email</Text>
-            <TextInput
-              placeholder="exemplo@email.com"
-              style={[styles.input]}
-            />
+            <TextInput placeholder="exemplo@email.com" style={[styles.input]}/>
 
             <Text style={[styles.label]}>Senha</Text>
-            <TextInput
-              placeholder="Digite sua senha"
-              secureTextEntry
-              style={[styles.input]}
-            />
+            <TextInput placeholder="Digite sua senha" secureTextEntry style={[styles.input]}/>
 
             <TouchableOpacity style={[styles.botao]}>
               <Text style={styles.botaoTexto}>Entrar</Text>
@@ -99,7 +102,7 @@ const styles = StyleSheet.create({
   },
   topBar: {
     height: 60,
-    backgroundColor: '#111',
+    backgroundColor: 'rgba(0, 0, 0, 0.7)',
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
@@ -121,7 +124,7 @@ const styles = StyleSheet.create({
     left: 0,
     width: 200,
     height: '25%',
-    backgroundColor: '#111',
+    backgroundColor: 'rgba(0, 0, 0, 0.7)',
     zIndex: 1,
   },
   menuItem: {
@@ -159,7 +162,7 @@ const styles = StyleSheet.create({
   },
   perfilConteudo: {
     width: '85%',
-    backgroundColor: 'rgba(255, 255, 255, 0.5)',
+    backgroundColor: 'rgba(22, 41, 56, 0.91)',
     borderRadius: 10,
     padding: 20,
   },
@@ -173,7 +176,7 @@ const styles = StyleSheet.create({
     fontSize: 20,
     fontWeight: '700',
     marginBottom: 20,
-    color: '#000',
+    color: '#fff',
     fontFamily: 'Montserrat',
   },
   label: {
@@ -181,17 +184,18 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     marginBottom: 10,
     fontFamily: 'Montserrat',
+    color: '#fff',
   },
   input: {
     borderBottomWidth: 1,
-    borderBottomColor: '#000',
+    borderBottomColor: '#fff',
     paddingVertical: 5, 
     marginBottom: 15,
     fontSize: 16,
-    color: '#162938',
+    color: '#fff',
   },
   botao: {
-    backgroundColor: '#162938',
+    backgroundColor: '#6b9e82',
     paddingVertical: 10,
     borderRadius: 6,
     alignItems: 'center',
